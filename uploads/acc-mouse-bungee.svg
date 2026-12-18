@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450" role="img" aria-label="IST Flex Mouse Bungee">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#e11d48" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#e11d48" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="50%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="darkShell" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="55%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="whiteShell" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#020617" flood-opacity="0.45"/>
+    </filter>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#020617" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <circle cx="300" cy="210" r="210" fill="url(#glow)"/>
+  <ellipse cx="300" cy="368" rx="190" ry="20" fill="#020617" opacity="0.28"/>
+  <g filter="url(#shadow)" transform="translate(300,224)">
+      <path d="M-84,82 L-54,18 L54,18 L84,82 Z" fill="url(#darkShell)" stroke="#475569" stroke-width="3"/>
+      <rect x="-86" y="76" width="172" height="16" rx="6" fill="#0f172a"/>
+      <path d="M8,18 C14,-44 48,-96 96,-116" fill="none" stroke="#94a3b8" stroke-width="9" stroke-linecap="round"/>
+      <path d="M8,18 C14,-44 48,-96 96,-116" fill="none" stroke="#1e293b" stroke-width="4" stroke-dasharray="8 6"/>
+      <circle cx="98" cy="-116" r="10" fill="#e11d48"/>
+      <path d="M-120,42 C-58,42 -42,-42 18,-62 C64,-78 88,-102 98,-116" fill="none" stroke="#e11d48" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
+    </g>
+  <text x="32" y="422" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2.2" fill="#e2e8f0" opacity="0.58">IST STORE</text>
+  <text x="568" y="422" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.4" fill="#e11d48" opacity="0.88">DESK CABLE ARM</text>
+</svg>

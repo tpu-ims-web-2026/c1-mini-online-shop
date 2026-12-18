@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450" role="img" aria-label="IST Ice Glass Mouse Skates">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#67e8f9" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#67e8f9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="50%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="darkShell" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="55%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="whiteShell" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#020617" flood-opacity="0.45"/>
+    </filter>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#020617" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <circle cx="300" cy="210" r="210" fill="url(#glow)"/>
+  <ellipse cx="300" cy="368" rx="190" ry="20" fill="#020617" opacity="0.28"/>
+  <defs>
+      <linearGradient id="iceGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#ecfeff"/>
+        <stop offset="45%" stop-color="#a5f3fc"/>
+        <stop offset="100%" stop-color="#38bdf8"/>
+      </linearGradient>
+    </defs>
+    <g filter="url(#shadow)" transform="translate(300,214) rotate(-5)">
+      <rect x="-152" y="-108" width="304" height="216" rx="20" fill="#111827" stroke="#67e8f9" stroke-width="2.5"/>
+      <path d="M-92,-56 C-92,-88 92,-88 92,-56 C92,-38 56,-34 0,-34 C-56,-34 -92,-38 -92,-56 Z" fill="url(#iceGrad)" stroke="#22d3ee" stroke-width="2.5"/>
+      <ellipse cx="0" cy="-2" rx="46" ry="18" fill="none" stroke="url(#iceGrad)" stroke-width="9"/>
+      <path d="M-76,40 C-76,22 76,22 76,40 C76,72 -76,72 -76,40 Z" fill="url(#iceGrad)" stroke="#22d3ee" stroke-width="2.5"/>
+      <polygon points="-130,-108 -70,-108 -150,70 -150,-20" fill="#ffffff" opacity="0.1"/>
+      <text x="0" y="96" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" letter-spacing="4" fill="#67e8f9">ICE GLASS</text>
+    </g>
+  <text x="32" y="422" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2.2" fill="#e2e8f0" opacity="0.58">IST STORE</text>
+  <text x="568" y="422" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.4" fill="#67e8f9" opacity="0.88">GLASS SKATES</text>
+</svg>
