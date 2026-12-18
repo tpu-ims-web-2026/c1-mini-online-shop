@@ -9,7 +9,7 @@ A mini online shop featuring gaming peripherals (mice, keyboards, mousepads, and
 
 Group Members
 - Mehmet Salih UÇAK – 24050702084
-- [2. Üye Adı Soyadı] – [Öğrenci Numarası] *(kendi hesabıyla ekleyecek)*
+- Atilla Kerim SARILMIŞ – 24050702063
 - [3. Üye Adı Soyadı] – [Öğrenci Numarası] *(kendi hesabıyla ekleyecek)*
 
 Technologies Used
